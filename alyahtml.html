@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Gambar dengan CSS</title>
+    <style>
+        /* CSS - letak di dalam <style> atau simpan sebagai .css */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .gambar-container {
+            margin: 20px auto;
+            padding: 15px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 600px;
+        }
+
+        .gambar-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 2px solid #3498db;
+            transition: transform 0.3s ease;
+        }
+
+        .gambar-container img:hover {
+            transform: scale(1.05);
+        }
+
+        .keterangan {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gambar-container">
+        <img src="alya.jpeg" alt="Contoh Gambar">
+        <p class="keterangan">Budak pendek.</p>
+    </div>
+
+</body>
+</html>
